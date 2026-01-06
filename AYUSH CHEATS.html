@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AYUSH CHEATS V.I.P | PREMIUM</title>
+    <style>
+        :root {
+            --primary: #00f2ff;
+            --accent: #ff004c;
+            --bg: #08080c;
+            --card-bg: rgba(15, 15, 25, 0.85);
+        }
+
+        * { 
+            box-sizing: border-box; 
+            cursor: crosshair;
+            font-family: 'Rajdhani', 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            background-image: 
+                radial-gradient(circle at 50% 50%, rgba(0, 242, 255, 0.05) 0%, transparent 50%),
+                linear-gradient(0deg, #08080c 0%, #12121f 100%);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #fff;
+            overflow: hidden;
+        }
+
+        /* Top Info Bar */
+        .info-header {
+            position: absolute;
+            top: 20px;
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .main-card {
+            width: 90%;
+            max-width: 450px;
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            padding: 40px;
+            text-align: center;
+            position: relative;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5), inset 0 0 20px rgba(0, 242, 255, 0.1);
+            overflow: hidden;
+        }
+
+        /* Animated Border */
+        .main-card::before {
+            content: '';
+            position: absolute;
+            top: -2px; left: -2px; right: -2px; bottom: -2px;
+            background: linear-gradient(45deg, var(--primary), transparent, var(--accent), transparent);
+            background-size: 400% 400%;
+            z-index: -1;
+            border-radius: 32px;
+            animation: borderFlow 10s ease infinite;
+        }
+
+        @keyframes borderFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .owner-badge {
+            background: rgba(255, 0, 76, 0.15);
+            border: 1px solid var(--accent);
+            padding: 5px 15px;
+            border-radius: 8px;
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 800;
+            display: inline-block;
+            margin-bottom: 20px;
+            box-shadow: 0 0 15px rgba(255, 0, 76, 0.3);
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin: 0;
+            background: linear-gradient(to bottom, #fff, #888);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -1px;
+        }
+
+        .dev-tag {
+            color: var(--primary);
+            font-size: 11px;
+            letter-spacing: 5px;
+            margin-bottom: 30px;
+            display: block;
+            opacity: 0.8;
+        }
+
+        .terminal {
+            background: rgba(0,0,0,0.6);
+            border-radius: 12px;
+            padding: 15px;
+            height: 120px;
+            font-family: 'Courier New', monospace;
+            font-size: 11px;
+            color: #00ff95;
+            text-align: left;
+            overflow-y: hidden;
+            border: 1px solid rgba(255,255,255,0.05);
+            margin-bottom: 25px;
+        }
+
+        .btn-main {
+            width: 100%;
+            padding: 18px;
+            background: var(--primary);
+            border: none;
+            border-radius: 15px;
+            color: #000;
+            font-weight: 800;
+            font-size: 16px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 10px 20px rgba(0, 242, 255, 0.3);
+        }
+
+        .btn-main:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(0, 242, 255, 0.5);
+            filter: brightness(1.1);
+        }
+
+        /* Progress Bar */
+        #procBar { display: none; margin: 25px 0; }
+        .loading-text {
+            color: var(--primary);
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+        .progress-container {
+            width: 100%;
+            height: 4px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .progress-fill {
+            height: 100%;
+            background: var(--primary);
+            width: 0%;
+            transition: width 1s linear;
+        }
+
+        .result-box {
+            display: none;
+            background: rgba(255,255,255,0.03);
+            padding: 25px;
+            border-radius: 20px;
+            border: 1px solid rgba(0, 255, 149, 0.3);
+            margin-top: 20px;
+            animation: slideUp 0.5s ease;
+        }
+
+        .key-text {
+            font-size: 1.5rem;
+            color: #fff;
+            text-shadow: 0 0 10px var(--primary);
+            display: block;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+
+        .social-grid {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .social-btn {
+            flex: 1;
+            padding: 12px;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.1);
+            background: rgba(255,255,255,0.05);
+            color: #fff;
+            font-size: 11px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-btn:hover { background: rgba(255,255,255,0.15); }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="info-header">
+        <div id="user-ip">IP: LOADING...</div>
+        <div id="live-clock">00:00:00</div>
+    </div>
+
+    <div class="main-card">
+        <div class="owner-badge">CORE V.I.P ACCESS</div>
+        
+        <h2>AYUSH CHEATS OFC</h2>
+        <span class="dev-tag">DESIGNED BY AYUSH</span>
+
+        <div class="terminal" id="term">
+            [SYS] Initialization successful...<br>
+            [SEC] Encryption: AES-256 Active<br>
+            [USR] Waiting for command...
+        </div>
+
+        <div id="action-area">
+            <button class="btn-main" onclick="startFlow()">Generate Access Key</button>
+        </div>
+
+        <div id="procBar">
+            <div class="loading-text">BYPASSING FIREWALL: <span id="timer">30</span>s</div>
+            <div class="progress-container">
+                <div class="progress-fill" id="p-fill"></div>
+            </div>
+        </div>
+
+        <div id="result-area" class="result-box">
+            <span style="font-size: 11px; color: #888;">DECRYPTED KEY:</span>
+            <span class="key-text" id="keyOutput">...</span>
+            <button class="btn-main" style="background: #00ff95; color: #000; box-shadow: 0 10px 20px rgba(0, 255, 149, 0.2);" onclick="copyKey()">Copy to Clipboard</button>
+        </div>
+
+        <div class="social-grid">
+            <a href="https://t.me/+evLVutqWpcBiMWJl" target="_blank" class="social-btn">TELEGRAM</a>
+            <a href="https://youtube.com/@ayushcheatsoffcial" target="_blank" class="social-btn">YOUTUBE</a>
+        </div>
+    </div>
+
+    <script>
+        // IP Fetching
+        fetch('https://api.ipify.org?format=json')
+            .then(res => res.json())
+            .then(data => document.getElementById('user-ip').innerText = `IP: ${data.ip}`)
+            .catch(() => document.getElementById('user-ip').innerText = "IP: PROTECTED");
+
+        // Live Clock
+        setInterval(() => {
+            const now = new Date();
+            document.getElementById('live-clock').innerText = now.toLocaleTimeString();
+        }, 1000);
+
+        const myEarnLink = "https://gplinks.co/iCFej";
+        const keyList = ["vs18ff-168-om0a4", "vs18ff-168-uY0kH", "vs18ff-168-4EX9d", "vs18ff-168-nwKQ0"];
+
+        function addLog(msg) {
+            const term = document.getElementById('term');
+            term.innerHTML += `<br>[>] ${msg}`;
+            term.scrollTop = term.scrollHeight;
+        }
+
+        function startFlow() {
+            document.getElementById('action-area').style.display = 'none';
+            document.getElementById('procBar').style.display = 'block';
+            
+            let timeLeft = 30;
+            const total = 30;
+
+            const coding = setInterval(() => {
+                const logs = ["Injecting packets...", "Analyzing security...", "Key discovery...", "Proxy rotation..."];
+                addLog(logs[Math.floor(Math.random()*logs.length)]);
+            }, 1200);
+
+            const timer = setInterval(() => {
+                timeLeft--;
+                document.getElementById('timer').innerText = timeLeft;
+                
+                // Update Progress Bar
+                let percent = ((total - timeLeft) / total) * 100;
+                document.getElementById('p-fill').style.width = percent + "%";
+
+                if(timeLeft <= 0) {
+                    clearInterval(timer);
+                    clearInterval(coding);
+                    window.location.href = myEarnLink;
+                }
+            }, 1000);
+        }
+
+        // Final Key Display (if returning from link)
+        if(window.location.hash === "#verify-complete") {
+            document.getElementById('action-area').style.display = 'none';
+            document.getElementById('result-area').style.display = 'block';
+            document.getElementById('keyOutput').innerText = keyList[Math.floor(Math.random()*keyList.length)];
+            addLog("ACCESS GRANTED BY AYUSH");
+        }
+
+        function copyKey() {
+            const text = document.getElementById('keyOutput').innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                alert("SUCCESS: Key copied to clipboard!");
+            });
+        }
+    </script>
+</body>
+</html>
